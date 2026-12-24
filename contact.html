@@ -37,12 +37,12 @@
 
     <!-- Sticky Header -->
     <header class="sticky top-0 z-40 border-b border-stone-300/80 bg-[#f7f4ef]/95 backdrop-blur">
-      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <a href="/" class="flex flex-col">
-          <span class="font-serif text-xl font-bold tracking-tight text-stone-900 sm:text-2xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3 sm:gap-4 sm:px-6 sm:py-4 lg:px-8">
+        <a href="/" class="flex min-w-0 flex-col">
+          <span class="font-serif text-lg font-bold tracking-tight text-stone-900 sm:text-2xl">
             Wildwood Haven Resort
           </span>
-          <span class="text-xs font-medium uppercase tracking-widest text-stone-500">
+          <span class="text-[10px] font-medium uppercase tracking-wider text-stone-500 sm:text-xs sm:tracking-widest">
             Mellen WI &bull; Copper Falls
           </span>
         </a>
@@ -56,24 +56,26 @@
           <a href="/contact" class="font-semibold text-amber-700">Contact</a>
         </nav>
 
-        <div class="flex items-center gap-3">
+        <div class="flex shrink-0 items-center gap-3">
           <a
             href="https://app.fireflyreservations.com/Reserve/Property/WildwoodHavenResortandCampground"
             target="_blank"
             rel="noopener noreferrer"
-            class="rounded-lg bg-amber-700 px-4 py-2.5 text-sm font-semibold text-amber-50 shadow-sm transition hover:bg-amber-800"
+            class="whitespace-nowrap rounded-lg bg-amber-700 px-3 py-2 text-xs font-semibold text-amber-50 shadow-sm transition hover:bg-amber-800 sm:px-4 sm:py-2.5 sm:text-sm"
           >
             Check Availability
           </a>
         </div>
       </div>
+
       <!-- Mobile Nav -->
-      <nav class="flex items-center justify-start gap-3 overflow-x-auto whitespace-nowrap border-t border-stone-200 bg-[#f7f4ef] px-3 py-2 text-xs font-semibold text-stone-700 md:hidden">
-        <a href="/glamping" class="shrink-0 px-2 py-1 hover:text-amber-700">Glamping</a>
-        <a href="/cabins" class="shrink-0 px-2 py-1 hover:text-amber-700">Cabins</a>
-        <a href="/rv-tent-sites" class="shrink-0 px-2 py-1 hover:text-amber-700">RV and Tent Campsites</a>
-        <a href="/explore" class="shrink-0 px-2 py-1 hover:text-amber-700">Explore</a>
-        <a href="/contact" class="shrink-0 px-2 py-1 text-amber-700">Contact</a>
+      <nav aria-label="Mobile navigation" class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 border-t border-stone-200 bg-[#f7f4ef] px-3 py-2 text-xs font-semibold text-stone-700 md:hidden">
+        <a href="/glamping" class="px-1.5 py-1 transition hover:text-amber-700">Glamping</a>
+        <a href="/cabins" class="px-1.5 py-1 transition hover:text-amber-700">Cabins</a>
+        <a href="/rv-tent-sites" class="px-1.5 py-1 transition hover:text-amber-700">RV and Tent Campsites</a>
+        <a href="/explore" class="px-1.5 py-1 transition hover:text-amber-700">Explore</a>
+        <a href="/policies" class="px-1.5 py-1 transition hover:text-amber-700">Policies</a>
+        <a href="/contact" class="px-1.5 py-1 text-amber-700">Contact</a>
       </nav>
     </header>
 
@@ -93,10 +95,10 @@
         </div>
       </section>
 
-      <!-- Contact Details & Map Slot -->
+      <!-- Contact Details -->
       <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
         <div class="grid gap-10 lg:grid-cols-2">
-          <!-- Info Cards -->
+          <!-- Address & Access Cards -->
           <div class="space-y-6">
             <div class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm sm:p-8">
               <p class="text-xs font-bold uppercase tracking-wider text-amber-700">Resort Address</p>
@@ -108,7 +110,7 @@
               <a
                 href="https://www.google.com/maps/search/?api=1&query=30551+Long+Lake+Road,+Mellen,+WI+54546"
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
                 class="mt-5 inline-block rounded-lg bg-amber-700 px-5 py-2.5 text-sm font-semibold text-amber-50 shadow-sm transition hover:bg-amber-800"
               >
                 Open in Google Maps &rarr;
@@ -116,51 +118,73 @@
             </div>
 
             <div class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm sm:p-8">
-              <p class="text-xs font-bold uppercase tracking-wider text-amber-700">Get in Touch</p>
-              <dl class="mt-4 space-y-4 text-sm text-stone-700">
-                <div>
-                  <dt class="font-bold text-stone-900">Phone</dt>
-                  <dd class="mt-0.5">
-                    <a href="tel:7156810852" class="text-stone-700 transition hover:text-amber-700">715.681.0852</a>
-                  </dd>
-                </div>
-                <div>
-                  <dt class="font-bold text-stone-900">Email</dt>
-                  <dd class="mt-0.5 flex flex-wrap items-center gap-2">
-                    <a href="mailto:wildwoodhavenresort@gmail.com?subject=Wildwood%20Haven%20Resort%20Inquiry" class="text-amber-700 underline underline-offset-4 transition hover:text-amber-800">wildwoodhavenresort@gmail.com</a>
-                    <button
-                      type="button"
-                      id="copy-email-btn"
-                      aria-label="Copy email address"
-                      class="rounded-md border border-stone-300 bg-[#f7f4ef] px-2.5 py-0.5 text-xs font-medium text-stone-700 transition hover:border-amber-600 hover:bg-amber-50 hover:text-amber-800 focus:outline-none focus:ring-2 focus:ring-amber-500/40"
-                    >
-                      Copy
-                    </button>
-                  </dd>
-                </div>
-                <div>
-                  <dt class="font-bold text-stone-900">Nearby Landmarks</dt>
-                  <dd class="mt-1 space-y-1 text-stone-600">
-                    <p>&bull; ~5 minutes to Copper Falls State Park</p>
-                    <p>&bull; Direct ride-out access to ATV/UTV trails</p>
-                  </dd>
-                </div>
-              </dl>
-            </div>
-          </div>
-
-          <!-- Map / Property Photo Placeholder -->
-          <div class="flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-6 shadow-sm sm:p-8">
-            <div>
               <p class="text-xs font-bold uppercase tracking-wider text-amber-700">Find Us on Long Lake</p>
               <h2 class="mt-2 font-serif text-2xl font-bold text-stone-900">Easy Northwoods Access</h2>
               <p class="mt-2 text-sm leading-relaxed text-stone-600">
                 Located right off Long Lake Road near Mellen, Wisconsin—quietly tucked into the woods yet minutes from Highway 13, fuel, groceries, and local dining.
               </p>
             </div>
-            <div class="mt-6 flex aspect-[4/3] w-full items-center justify-center rounded-xl bg-stone-200 text-sm font-medium text-stone-500">
-              [Photo / Map: Wildwood Haven Resort Location]
-            </div>
+          </div>
+
+          <!-- Get in Touch Card -->
+          <div class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-wider text-amber-700">Get in Touch</p>
+            <dl class="mt-4 space-y-4 text-sm text-stone-700">
+              <div>
+                <dt class="font-bold text-stone-900">Phone</dt>
+                <dd class="mt-0.5">
+                  <a href="tel:7156810852" class="text-stone-700 transition hover:text-amber-700">715.681.0852</a>
+                </dd>
+              </div>
+              <div>
+                <dt class="font-bold text-stone-900">Email</dt>
+                <dd class="mt-0.5 flex flex-wrap items-center gap-2">
+                  <a href="mailto:wildwoodhavenresort@gmail.com?subject=Wildwood%20Haven%20Resort%20Inquiry" class="text-amber-700 underline underline-offset-4 transition hover:text-amber-800">wildwoodhavenresort@gmail.com</a>
+                  <button
+                    type="button"
+                    id="copy-email-btn"
+                    aria-label="Copy email address"
+                    class="rounded-md border border-stone-300 bg-[#f7f4ef] px-2.5 py-0.5 text-xs font-medium text-stone-700 transition hover:border-amber-600 hover:bg-amber-50 hover:text-amber-800 focus:outline-none focus:ring-2 focus:ring-amber-500/40"
+                  >
+                    Copy
+                  </button>
+                </dd>
+              </div>
+              <div>
+                <dt class="font-bold text-stone-900">Follow Us</dt>
+                <dd class="mt-1 flex flex-wrap items-center gap-4">
+                  <a
+                    href="https://www.facebook.com/wildwoodhavenresort/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1.5 font-medium text-amber-700 transition hover:text-amber-800 hover:underline"
+                  >
+                    <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.5-3.91 3.79-3.91 1.1 0 2.25.2 2.25.2v2.47h-1.27c-1.25 0-1.64.78-1.64 1.58v1.87h2.79l-.45 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94Z" />
+                    </svg>
+                    <span>Facebook</span>
+                  </a>
+                  <a
+                    href="https://www.instagram.com/wildwoodhavenresort/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1.5 font-medium text-amber-700 transition hover:text-amber-800 hover:underline"
+                  >
+                    <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm8.85 1.35a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8Z" />
+                    </svg>
+                    <span>Instagram</span>
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt class="font-bold text-stone-900">Nearby Landmarks</dt>
+                <dd class="mt-1 space-y-1 text-stone-600">
+                  <p>&bull; ~5 minutes to Copper Falls State Park</p>
+                  <p>&bull; Direct ride-out access to ATV/UTV trails</p>
+                </dd>
+              </div>
+            </dl>
           </div>
         </div>
       </section>
@@ -181,6 +205,32 @@
                 class="transition hover:text-amber-300"
               >wildwoodhavenresort@gmail.com</a>
             </p>
+            <div class="mt-3 flex items-center gap-4 text-sm">
+              <a
+                href="https://www.facebook.com/wildwoodhavenresort/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Wildwood Haven Resort on Facebook"
+                class="inline-flex items-center gap-1.5 transition hover:text-amber-300"
+              >
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.5-3.91 3.79-3.91 1.1 0 2.25.2 2.25.2v2.47h-1.27c-1.25 0-1.64.78-1.64 1.58v1.87h2.79l-.45 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94Z" />
+                </svg>
+                <span>Facebook</span>
+              </a>
+              <a
+                href="https://www.instagram.com/wildwoodhavenresort/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Wildwood Haven Resort on Instagram"
+                class="inline-flex items-center gap-1.5 transition hover:text-amber-300"
+              >
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm8.85 1.35a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8Z" />
+                </svg>
+                <span>Instagram</span>
+              </a>
+            </div>
           </div>
           <nav class="flex flex-wrap gap-6 text-sm">
             <a href="/glamping" class="transition hover:text-amber-300">Glamping</a>
